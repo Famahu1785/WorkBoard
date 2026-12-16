@@ -1,0 +1,49 @@
+
+PORT=3000
+
+# ===================================
+# BASE DE DATOS - TESTING A5
+# ===================================
+
+DB_HOST=ep-holy-cell-bd8333nd.c-8.us-east-2.aws.neon.tech
+DB_PORT=5432
+DB_USER=workboard_a5
+DB_PASSWORD= 73c19fa5979c737c8959eb1fde426b568122582df11f7038
+DB_NAME=workboard_bd
+
+DB_SYNC=false
+DB_SSL=true
+
+# ===================================
+# AUTENTICACION Y SEGURIDAD
+# ===================================
+
+JWT_SECRET=
+CORS_ORIGINS=http://localhost:4200
+
+# ===================================
+# SERVICIO DE CORREO WORKBOARD
+# ===================================
+
+MAIL_ENABLED=true
+MAIL_PROVIDER=smtp
+MAIL_USER=workboardunivallepueb@gmail.com
+MAIL_APP_PASSWORD= hvqltwmyofuhkhdm
+
+MAIL_ALLOWED_RECIPIENTS=
+MAIL_ALLOW_ALL=false
+
+MAIL_APP_URL=http://localhost:4200
+AUTH_REQUIRE_EMAIL_CODE=true
+
+# ===================================
+# SERVICIO DE CORREO PARA DESPLIEGUE
+# ===================================
+
+BREVO_API_KEY=
+
+# ===================================
+# RETENCION AUTOMATICA
+# ===================================
+
+ARCHIVE_AUTO_PURGE=false

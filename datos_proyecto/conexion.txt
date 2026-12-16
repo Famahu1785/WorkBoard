@@ -1,0 +1,6 @@
+postgresql://workboard_tester:npg_pd2RlIxgbD8T@ep-twilight-smoke-bdqqqmys.c-8.us-east-2.aws.neon.tech/workboard_bd?sslmode=require&channel_binding=require
+
+usuario: workboard_tester
+host: ep-twilight-smoke-bdqqqmys.c-8.us-east-2.aws.neon.tech
+pasword: npg_pd2RlIxgbD8T
+nombre bd: workboard_bd
